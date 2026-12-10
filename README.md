@@ -2,7 +2,7 @@
 
 Every review answered in your voice. The bad ones reach you first.
 
-[Live demo](https://replyright.vercel.app) | [Source](https://github.com/SohaibRamzan01/replyright)
+[Live demo](https://replyright-sohaib.vercel.app) | [Source](https://github.com/SohaibRamzan01/replyright)
 
 ReplyRight helps restaurants, cafes, hotels, clinics, salons and local shops draft specific owner replies, catch unhappy customers and see recurring feedback. Choose a fictional business with 12 or 8 reviews, switch between Warm, Professional and Short, or paste one review for live AI.
 

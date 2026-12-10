@@ -3,7 +3,7 @@ export const app = {
   slug: "replyright",
   tagline: "Every review answered in your voice. The bad ones reach you first.",
   repoUrl: "https://github.com/SohaibRamzan01/replyright",
-  liveUrl: "https://replyright.vercel.app",
+  liveUrl: "https://replyright-sohaib.vercel.app",
   portfolioUrl: "https://muhammadsohaib.vercel.app",
   upworkUrl: "https://www.upwork.com/freelancers/sohaibramzan",
 } as const;
