@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T23:12:43.423775+00:00",
+  "title": "Design System: ReplyRight",
+  "extensions": {
+    "colorMeta": {
+      "background": {
+        "role": "neutral",
+        "displayName": "Warm paper",
+        "tonalRamp": [
+          "oklch(0.150 0.0033 85)",
+          "oklch(0.260 0.0058 85)",
+          "oklch(0.370 0.0082 85)",
+          "oklch(0.480 0.0100 85)",
+          "oklch(0.590 0.0100 85)",
+          "oklch(0.700 0.0100 85)",
+          "oklch(0.820 0.0072 85)",
+          "oklch(0.950 0.0020 85)"
+        ]
+      },
+      "foreground": {
+        "role": "neutral",
+        "displayName": "Brown ink",
+        "tonalRamp": [
+          "oklch(0.150 0.0073 65)",
+          "oklch(0.260 0.0127 65)",
+          "oklch(0.370 0.0181 65)",
+          "oklch(0.480 0.0220 65)",
+          "oklch(0.590 0.0220 65)",
+          "oklch(0.700 0.0220 65)",
+          "oklch(0.820 0.0158 65)",
+          "oklch(0.950 0.0044 65)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Light paper",
+        "tonalRamp": [
+          "oklch(0.150 0.0010 85)",
+          "oklch(0.260 0.0017 85)",
+          "oklch(0.370 0.0025 85)",
+          "oklch(0.480 0.0030 85)",
+          "oklch(0.590 0.0030 85)",
+          "oklch(0.700 0.0030 85)",
+          "oklch(0.820 0.0022 85)",
+          "oklch(0.950 0.0006 85)"
+        ]
+      },
+      "brand": {
+        "role": "primary",
+        "displayName": "Basil",
+        "tonalRamp": [
+          "oklch(0.150 0.0300 152)",
+          "oklch(0.260 0.0520 152)",
+          "oklch(0.370 0.0740 152)",
+          "oklch(0.480 0.0900 152)",
+          "oklch(0.590 0.0900 152)",
+          "oklch(0.700 0.0900 152)",
+          "oklch(0.820 0.0648 152)",
+          "oklch(0.950 0.0180 152)"
+        ]
+      },
+      "brand-foreground": {
+        "role": "neutral",
+        "displayName": "Warm white",
+        "tonalRamp": [
+          "oklch(0.150 0.0017 85)",
+          "oklch(0.260 0.0029 85)",
+          "oklch(0.370 0.0041 85)",
+          "oklch(0.480 0.0050 85)",
+          "oklch(0.590 0.0050 85)",
+          "oklch(0.700 0.0050 85)",
+          "oklch(0.820 0.0036 85)",
+          "oklch(0.950 0.0010 85)"
+        ]
+      },
+      "secondary": {
+        "role": "neutral",
+        "displayName": "Oat",
+        "tonalRamp": [
+          "oklch(0.150 0.0040 85)",
+          "oklch(0.260 0.0069 85)",
+          "oklch(0.370 0.0099 85)",
+          "oklch(0.480 0.0120 85)",
+          "oklch(0.590 0.0120 85)",
+          "oklch(0.700 0.0120 85)",
+          "oklch(0.820 0.0086 85)",
+          "oklch(0.950 0.0024 85)"
+        ]
+      },
+      "muted-foreground": {
+        "role": "neutral",
+        "displayName": "Soft brown",
+        "tonalRamp": [
+          "oklch(0.150 0.0073 65)",
+          "oklch(0.260 0.0127 65)",
+          "oklch(0.370 0.0181 65)",
+          "oklch(0.480 0.0220 65)",
+          "oklch(0.590 0.0220 65)",
+          "oklch(0.700 0.0220 65)",
+          "oklch(0.820 0.0158 65)",
+          "oklch(0.950 0.0044 65)"
+        ]
+      },
+      "warn": {
+        "role": "secondary",
+        "displayName": "Toasted amber",
+        "tonalRamp": [
+          "oklch(0.150 0.0350 70)",
+          "oklch(0.260 0.0607 70)",
+          "oklch(0.370 0.0863 70)",
+          "oklch(0.480 0.1050 70)",
+          "oklch(0.590 0.1050 70)",
+          "oklch(0.700 0.1050 70)",
+          "oklch(0.820 0.0756 70)",
+          "oklch(0.950 0.0210 70)"
+        ]
+      },
+      "star": {
+        "role": "secondary",
+        "displayName": "Golden stars",
+        "tonalRamp": [
+          "oklch(0.150 0.0467 75)",
+          "oklch(0.260 0.0809 75)",
+          "oklch(0.370 0.1151 75)",
+          "oklch(0.480 0.1400 75)",
+          "oklch(0.590 0.1400 75)",
+          "oklch(0.700 0.1400 75)",
+          "oklch(0.820 0.1008 75)",
+          "oklch(0.950 0.0280 75)"
+        ],
+        "note": "Tonal ramp is a derived panel preview; only the frontmatter canonical value is normative."
+      },
+      "bad": {
+        "role": "secondary",
+        "displayName": "Tomato",
+        "tonalRamp": [
+          "oklch(0.150 0.0567 30)",
+          "oklch(0.260 0.0982 30)",
+          "oklch(0.370 0.1398 30)",
+          "oklch(0.480 0.1700 30)",
+          "oklch(0.590 0.1700 30)",
+          "oklch(0.700 0.1700 30)",
+          "oklch(0.820 0.1224 30)",
+          "oklch(0.950 0.0340 30)"
+        ]
+      },
+      "info": {
+        "role": "secondary",
+        "displayName": "Muted blue",
+        "tonalRamp": [
+          "oklch(0.150 0.0233 230)",
+          "oklch(0.260 0.0404 230)",
+          "oklch(0.370 0.0576 230)",
+          "oklch(0.480 0.0700 230)",
+          "oklch(0.590 0.0700 230)",
+          "oklch(0.700 0.0700 230)",
+          "oklch(0.820 0.0504 230)",
+          "oklch(0.950 0.0140 230)"
+        ]
+      },
+      "border": {
+        "role": "neutral",
+        "displayName": "Paper edge",
+        "tonalRamp": [
+          "oklch(0.150 0.0060 85)",
+          "oklch(0.260 0.0104 85)",
+          "oklch(0.370 0.0148 85)",
+          "oklch(0.480 0.0180 85)",
+          "oklch(0.590 0.0180 85)",
+          "oklch(0.700 0.0180 85)",
+          "oklch(0.820 0.0130 85)",
+          "oklch(0.950 0.0036 85)"
+        ]
+      },
+      "input": {
+        "role": "neutral",
+        "displayName": "Field stroke",
+        "tonalRamp": [
+          "oklch(0.150 0.0060 85)",
+          "oklch(0.260 0.0104 85)",
+          "oklch(0.370 0.0148 85)",
+          "oklch(0.480 0.0180 85)",
+          "oklch(0.590 0.0180 85)",
+          "oklch(0.700 0.0180 85)",
+          "oklch(0.820 0.0130 85)",
+          "oklch(0.950 0.0036 85)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero claim with responsive growth."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Reply and topic titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Review and reply reading."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Controls and operational detail."
+      },
+      "kpi": {
+        "displayName": "KPI",
+        "purpose": "Tabular review totals."
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow-soft",
+        "value": "0 8px 24px -16px oklch(0.25 0.022 65 / 15%)",
+        "purpose": "Dashboard and held hero review."
+      },
+      {
+        "name": "shadow-lift",
+        "value": "0 3px 5px -3px oklch(0.25 0.022 65 / 8%), 0 20px 50px -30px oklch(0.25 0.022 65 / 24%)",
+        "purpose": "Foreground hero review."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.2, 0, 0, 1)",
+        "purpose": "Shared easing."
+      },
+      {
+        "name": "dur-1",
+        "value": "120ms",
+        "purpose": "Control feedback."
+      },
+      {
+        "name": "dur-2",
+        "value": "240ms",
+        "purpose": "Draft and sheet transitions."
+      },
+      {
+        "name": "dur-3",
+        "value": "400ms",
+        "purpose": "Hero movement."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "description": "Shared primary action.",
+      "html": "<button class=\"ds-button-primary\">Approve</button>",
+      "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;border:1px solid transparent;border-radius:var(--radius);background:var(--brand);color:var(--brand-foreground);font-family:var(--font-sans);font-size:14px;font-weight:500;cursor:pointer;transition:opacity var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out)}.ds-button-primary:hover{background:color-mix(in oklch,var(--brand) 80%,transparent)}.ds-button-primary:focus-visible{outline:2px solid var(--ring);outline-offset:4px}.ds-button-primary:active{transform:translateY(1px)}.ds-button-primary:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none;animation:none}}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "description": "Shared outline action.",
+      "html": "<button class=\"ds-button-outline\">Copy</button>",
+      "css": ".ds-button-outline{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--background);color:var(--foreground);font-family:var(--font-sans);font-size:14px;font-weight:500;cursor:pointer;transition:opacity var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out)}.ds-button-outline:hover{background:var(--muted)}.ds-button-outline:focus-visible{outline:2px solid var(--ring);outline-offset:4px}.ds-button-outline:active{transform:translateY(1px)}.ds-button-outline:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-outline{transition:none;animation:none}}",
+      "refersTo": "button-outline"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "description": "Shared ghost action.",
+      "html": "<button class=\"ds-button-ghost\">How it works</button>",
+      "css": ".ds-button-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;border:1px solid transparent;border-radius:var(--radius);background:transparent;color:var(--foreground);font-family:var(--font-sans);font-size:14px;font-weight:500;cursor:pointer;transition:opacity var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out)}.ds-button-ghost:hover{background:var(--muted)}.ds-button-ghost:focus-visible{outline:2px solid var(--ring);outline-offset:4px}.ds-button-ghost:active{transform:translateY(1px)}.ds-button-ghost:disabled{opacity:.5;pointer-events:none}@media(prefers-reduced-motion:reduce){.ds-button-ghost{transition:none;animation:none}}",
+      "refersTo": "button-ghost"
+    },
+    {
+      "name": "Business Field",
+      "kind": "input",
+      "description": "Labelled field with a visible focus outline.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-business\">Business name</label><input class=\"ds-field\" id=\"ds-business\" placeholder=\"Your business\"/>",
+      "css": ".ds-field-label{display:block;margin-bottom:8px;font:500 14px var(--font-sans);color:var(--foreground)}.ds-field{min-height:44px;width:100%;padding:4px 10px;border:1px solid var(--input);border-radius:var(--radius);background:transparent;color:var(--foreground);font:16px var(--font-sans);caret-color:var(--brand)}.ds-field::placeholder{color:var(--muted-foreground)}.ds-field:focus-visible{outline:2px solid var(--ring);outline-offset:4px}.ds-field:disabled{opacity:.5;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-field{transition:none;animation:none}.ds-field-label{transition:none;animation:none}}"
+    },
+    {
+      "name": "Ready Status",
+      "kind": "chip",
+      "description": "Noninteractive status pairs color, icon and explicit wording.",
+      "html": "<span class=\"ds-status\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"m5 12 4 4L19 6\"/></svg>Ready to post</span>",
+      "css": ".ds-status{display:inline-flex;align-items:center;gap:5px;padding:4px 7px;border-radius:5px;background:color-mix(in oklch,var(--ok) 8%,transparent);color:var(--ok);font:500 11px/16px var(--font-sans)}@media(prefers-reduced-motion:reduce){.ds-status{transition:none;animation:none}}",
+      "refersTo": "status-ready"
+    },
+    {
+      "name": "Draft Inset",
+      "kind": "card",
+      "description": "Warm-paper reply surface within the light-paper workspace.",
+      "html": "<section class=\"ds-draft\"><h3>Response from the owner</h3><p>It is lovely to hear you enjoyed the pizza.</p></section>",
+      "css": ".ds-draft{min-height:230px;padding:20px;border:1px solid var(--border);border-radius:10px;background:var(--background);color:var(--foreground)}.ds-draft h3{margin:0 0 16px;color:var(--brand);font:600 12px/16px var(--font-sans)}.ds-draft p{margin:0;font:14px/28px var(--font-sans)}@media(prefers-reduced-motion:reduce){.ds-draft{transition:none;animation:none}}",
+      "refersTo": "draft"
+    },
+    {
+      "name": "Workspace Tabs",
+      "kind": "nav",
+      "description": "Mobile pane navigation; both panes render together on desktop.",
+      "html": "<nav class=\"ds-tabs\" aria-label=\"Review workspace\"><button class=\"ds-tab ds-active\" aria-current=\"page\">Reviews (12)</button><button class=\"ds-tab\">Reply draft</button></nav>",
+      "css": ".ds-tabs{display:inline-flex;gap:0;padding:3px;border-radius:var(--radius);background:var(--muted);font-family:var(--font-sans)}.ds-tab{min-height:44px;padding:2px 12px;border:1px solid transparent;border-radius:calc(var(--radius)*.8);background:transparent;color:var(--muted-foreground);font:500 14px var(--font-sans);cursor:pointer;transition:opacity var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out)}.ds-tab:hover{color:var(--foreground)}.ds-tab.ds-active{background:var(--background);color:var(--foreground);box-shadow:0 1px 3px 0 rgb(0 0 0 / .1),0 1px 2px -1px rgb(0 0 0 / .1)}.ds-tab:focus-visible{outline:2px solid var(--ring);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-tab{transition:none;animation:none}.ds-active{transition:none;animation:none}.ds-tabs{transition:none;animation:none}}"
+    },
+    {
+      "name": "Review Row",
+      "kind": "custom",
+      "description": "Selected feed row uses tinted paper rather than a floating card.",
+      "html": "<button class=\"ds-review\" aria-pressed=\"true\"><strong>A. M.</strong><p>The sourdough pizza was spot on.</p><span>Positive ? food ? staff</span></button>",
+      "css": ".ds-review{display:block;width:100%;padding:22px 28px;text-align:left;border:0;border-bottom:1px solid var(--border);background:color-mix(in oklch,var(--brand) 5%,var(--card));color:var(--foreground);font:14px/24px var(--font-sans);cursor:pointer;transition:background var(--dur-1) var(--ease-out)}.ds-review strong{font-weight:600}.ds-review p{margin:12px 0}.ds-review span{color:var(--muted-foreground);font-size:12px}.ds-review:hover{background:var(--background)}.ds-review:focus-visible{outline:2px solid var(--ring);outline-offset:4px}@media(prefers-reduced-motion:reduce){.ds-review{transition:none;animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A little care. In every reply.",
+    "overview": "ReplyRight pairs a warm editorial introduction with a compact review workspace. Basil actions, brown ink and paper-like surfaces make operational details approachable. The speech-bubble checkmark and Bricolage wordmark carry the identity; the miniature review workflow supplies the illustration without photography.\n\nThe interface keeps the owner's decision visible: sentiment, topics and held-review states sit beside an editable reply. Fictional samples and placeholder replies are labelled, and approval stays local. These labels are part of the interface's clarity, not decorative copy.",
+    "keyCharacteristics": [
+      "Warm paper surfaces and restrained basil emphasis.",
+      "Expressive headings paired with compact, readable interface text.",
+      "Status conveyed through words, SVG icons and color together.",
+      "Quiet motion that disappears with reduced-motion preferences."
+    ],
+    "rules": [
+      {
+        "name": "The Status Has Words Rule",
+        "body": "Pair status color with a label and icon; the feed and reply panel must remain understandable without color.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Use Bricolage for identity, headings and large totals; use Inter for reading, controls and operational detail.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** use warm surface layers and basil primary actions.",
+      "**Do** pair status color with readable labels and SVG icons.",
+      "**Do** retain mobile feed/reply tabs, two-by-two KPIs and visible focus.",
+      "**Do** label fictional samples, placeholder replies and local approval.",
+      "**Do** honor reduced-motion preferences across CSS and component motion."
+    ],
+    "donts": [
+      "**Don't** carry the discarded dark/violet Lab Kit identity into new ReplyRight surfaces.",
+      "**Don't** use the golden rating-star color as small body text.",
+      "**Don't** add a separate floating shadow to every review row.",
+      "**Don't** imply that this demo posts approved replies externally."
+    ]
+  }
+}

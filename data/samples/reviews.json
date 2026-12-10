@@ -1,0 +1,178 @@
+[
+  {
+    "id": "basil-and-brick",
+    "title": "Basil & Brick",
+    "meta": "12 reviews · Italian restaurant in Leeds · fictional",
+    "input": {
+      "business": {
+        "name": "Basil & Brick",
+        "type": "Italian restaurant in Leeds",
+        "signOff": "Giulia, Basil & Brick",
+        "offers": [
+          "Invite the reviewer to contact us at hello@basilandbrick.example"
+        ]
+      },
+      "tone": "warm",
+      "reviews": [
+        {
+          "id": "basil-and-brick-0",
+          "author": "A. M.",
+          "stars": 5,
+          "date": "2026-12-08",
+          "text": "The sourdough pizza was spot on. Marco made our little boy feel so welcome and remembered his name all evening. A lovely Friday night."
+        },
+        {
+          "id": "basil-and-brick-1",
+          "author": "D. K.",
+          "stars": 1,
+          "date": "2026-12-07",
+          "text": "Waited 50 minutes for our mains. My pasta was cold when it finally arrived. Nobody checked on us. Really disappointing."
+        },
+        {
+          "id": "basil-and-brick-2",
+          "author": "S. P.",
+          "stars": 3,
+          "date": "2026-12-06",
+          "text": "Good food, too loud. The mushroom risotto was lovely but we could barely hear each other over the music."
+        },
+        {
+          "id": "basil-and-brick-3",
+          "author": "J. R.",
+          "stars": 2,
+          "date": "2026-12-05",
+          "text": "Ordered delivery for two. The garlic bread was missing and the pizzas had slid to one side of the boxes. Tasted fine but not what we hoped for."
+        },
+        {
+          "id": "basil-and-brick-4",
+          "author": "L. W.",
+          "stars": 4,
+          "date": "2026-12-04",
+          "text": "A bit pricey for a midweek meal, but the burrata and tomato pizza tasted excellent. Would come back for a special occasion."
+        },
+        {
+          "id": "basil-and-brick-5",
+          "author": "H. B.",
+          "stars": 5,
+          "date": "2026-12-03",
+          "text": "The place was spotless, even the loos. Lovely cosy lighting and a proper relaxed dinner after work."
+        },
+        {
+          "id": "basil-and-brick-6",
+          "author": "N. F.",
+          "stars": 5,
+          "date": "2026-12-02",
+          "text": "Marco talked us through the menu without rushing us. The aubergine starter was the highlight. Already planning another visit."
+        },
+        {
+          "id": "basil-and-brick-7",
+          "author": "E. T.",
+          "stars": 4,
+          "date": "2026-12-01",
+          "text": "Popped in without a booking. Seated quickly, good pizza and a friendly team. Tables are a little close together."
+        },
+        {
+          "id": "basil-and-brick-8",
+          "author": "R. C.",
+          "stars": 5,
+          "date": "2026-11-30",
+          "text": "Collected two pizzas on the way home. Both still hot, crisp bases and generous toppings. Collection was really easy."
+        },
+        {
+          "id": "basil-and-brick-9",
+          "author": "M. G.",
+          "stars": 2,
+          "date": "2026-11-29",
+          "text": "The table was sticky when we sat down. Asked twice for it to be wiped. Not a great first impression, although the waiter was polite."
+        },
+        {
+          "id": "basil-and-brick-10",
+          "author": "K. D.",
+          "stars": 5,
+          "date": "2026-11-28",
+          "text": "Lunch with my sister. The lemon dessert was wonderful and nobody hurried us out. Such a comfortable little spot."
+        },
+        {
+          "id": "basil-and-brick-11",
+          "author": "P. S.",
+          "stars": 4,
+          "date": "2026-11-27",
+          "text": "Really tasty pasta and sensible portions. Our drinks took a while but the staff were friendly about it."
+        }
+      ]
+    }
+  },
+  {
+    "id": "harbour-lane-dental",
+    "title": "Harbour Lane Dental",
+    "meta": "8 reviews · Dental clinic · fictional",
+    "input": {
+      "business": {
+        "name": "Harbour Lane Dental",
+        "type": "Dental clinic",
+        "signOff": "Alex, Harbour Lane Dental",
+        "offers": [
+          "Invite the reviewer to contact us at reception@harbourlane.example"
+        ]
+      },
+      "tone": "warm",
+      "reviews": [
+        {
+          "id": "harbour-lane-dental-0",
+          "author": "C. H.",
+          "stars": 5,
+          "date": "2026-12-08",
+          "text": "The receptionist was kind on the phone and explained how to find the entrance. Calm, welcoming place."
+        },
+        {
+          "id": "harbour-lane-dental-1",
+          "author": "B. L.",
+          "stars": 1,
+          "date": "2026-12-07",
+          "text": "Sat in the waiting room for 45 minutes past my appointment. No update from reception until I asked."
+        },
+        {
+          "id": "harbour-lane-dental-2",
+          "author": "F. N.",
+          "stars": 5,
+          "date": "2026-12-06",
+          "text": "Very clean reception and clear signs. The team explained the paperwork in plain English, which I appreciated."
+        },
+        {
+          "id": "harbour-lane-dental-3",
+          "author": "G. V.",
+          "stars": 3,
+          "date": "2026-12-05",
+          "text": "Friendly people but the price list on the desk was confusing. Had to ask a few times to understand the charges."
+        },
+        {
+          "id": "harbour-lane-dental-4",
+          "author": "T. A.",
+          "stars": 5,
+          "date": "2026-12-04",
+          "text": "Easy to get through on the phone. The front desk team were patient with all my questions."
+        },
+        {
+          "id": "harbour-lane-dental-5",
+          "author": "I. J.",
+          "stars": 2,
+          "date": "2026-12-03",
+          "text": "Called twice about a booking query and never heard back. Frustrating when you are trying to plan around work."
+        },
+        {
+          "id": "harbour-lane-dental-6",
+          "author": "V. O.",
+          "stars": 4,
+          "date": "2026-12-02",
+          "text": "Bright, tidy place and friendly reception. Parking nearby was tricky but that is not really their fault."
+        },
+        {
+          "id": "harbour-lane-dental-7",
+          "author": "W. E.",
+          "stars": 5,
+          "date": "2026-12-01",
+          "text": "Clear booking reminders and a peaceful waiting area. Everything felt well organised."
+        }
+      ]
+    }
+  }
+]
